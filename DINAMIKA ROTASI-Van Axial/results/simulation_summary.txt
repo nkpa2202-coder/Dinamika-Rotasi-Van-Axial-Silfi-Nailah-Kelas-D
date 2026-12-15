@@ -1,0 +1,19 @@
+RINGKASAN SIMULASI DINAMIKA ROTASI MOTOR WEG
+
+Produk: WEG IE3 1.5 kW, product code 13002622
+Momen inersia rotor (datasheet): 0.0066 kg m^2
+Torsi nominal (datasheet): 9.88 N m
+Torsi locked-rotor (hasil hitung dari 290%): 28.65 N m
+Torsi breakdown (hasil hitung dari 320%): 31.62 N m
+Kecepatan sinkron (hasil hitung): 1500.0 rpm
+Kecepatan akhir model: 1498.41 rpm
+Waktu menuju 90% kecepatan akhir model: 0.051000000000000004
+Waktu menuju 95% kecepatan akhir model: 0.056
+Energi kinetik rotasi akhir: 81.25 J
+
+BATASAN PENTING
+1. Model memakai kurva torsi-kecepatan interpolasi linear dari tiga titik; bukan kurva pabrikan lengkap.
+2. Torsi rugi viskos B*omega dengan B=0.002 N m s/rad adalah asumsi ilustratif.
+3. Torsi breakdown dihitung besarnya, tetapi tidak dimasukkan ke kurva karena datasheet tidak memberi rpm saat breakdown torque.
+4. Tidak ada beban kipas, sehingga ini bukan simulasi motor-axial fan yang terpasang.
+5. Model ini bukan model elektromagnetik dq penuh; arus, fluks, dan transien listrik tidak dihitung.

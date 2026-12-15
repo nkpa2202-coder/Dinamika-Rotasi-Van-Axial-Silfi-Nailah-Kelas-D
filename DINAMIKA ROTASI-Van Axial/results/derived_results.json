@@ -1,0 +1,13 @@
+{
+  "synchronous_speed_rpm": 1500.0,
+  "synchronous_angular_speed_rad_s": 157.07963267948966,
+  "locked_rotor_torque_Nm": 28.652,
+  "breakdown_torque_Nm": 31.616000000000003,
+  "estimated_final_no_load_speed_rpm": 1498.4118085257362,
+  "time_to_90_percent_final_speed_s": 0.051000000000000004,
+  "time_to_95_percent_final_speed_s": 0.056,
+  "final_rotational_energy_J": 81.25190455204725,
+  "final_motor_torque_Nm": 0.31382663531452515,
+  "final_assumed_loss_torque_Nm": 0.31382663531444327,
+  "model_scope": "mechanical reduced-order, no external fan load, not full dq electromagnetic model"
+}
